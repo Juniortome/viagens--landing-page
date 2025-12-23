@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viajaki - Explore o Mundo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home">
+
+<header>
+    <nav>
+        <a href="#home" class="logo">Viajaki</a>
+        <ul class="nav-links">
+            <li><a href="#tripme">Viagens</a></li>
+            <li><a href="#meetus">Sobre Nós</a></li>
+            <li><a href="#advice">Dicas</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero-banner">
+        <h1>Descubra o Inesperado</h1>
+        <p>De vilarejos escondidos na Europa a praias remotas no Pacífico. O seu próximo destino começa aqui.</p>
+        <a href="#tripme" class="cta-button">Ver Destinos</a>
+    </section>
+
+    <section id="tripme">
+        <h2>Próximas Aventuras</h2>
+
+        <div class="cards-container">
+            <div class="card">
+                <img src="https://viajoteca.com/wp-content/uploads/2021/01/Cochem.jpg"
+                     alt="[Imagem de um vilarejo na Alemanha]" class="card-img">
+                <div class="card-content">
+                    <h3>Vilarejos Medievais (Alemanha)</h3>
+                    <p>Explore a arquitetura e história de vilas paradas no tempo na Europa Central.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://viagemeturismo.abril.com.br/wp-content/uploads/2016/12/positano-costa-amalfitana-italia-2-e1482523120685.jpeg?quality=70&strip=info&w=1280&h=720&crop=1"
+                     alt="[Imagem da Costa Italiana]" class="card-img">
+                <div class="card-content">
+                    <h3>Costa de Amalfi (Itália)</h3>
+                    <p>A beleza das montanhas encontrando o mar azul num dos destinos mais cobiçados.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://www.guiadasemana.com.br/contentFiles/image/opt_w720h445/2018/05/FEA/51573_colmar.jpg"
+                     alt="[Imagem da COLMAR (FRANÇA)]" class="card-img">
+                <div class="card-content">
+                    <h3>Colmar (França)</h3>
+                    <p>Aprecie a arquitetura germânica das casas do tempo em que a cidade oscilava entre o controle da França e da Alemanha.</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="#home" class="back-to-top">↑ Voltar ao Topo</a>
+    </section>
+
+    <section id="meetus">
+        <h2>Nossa História</h2>
+
+        <div class="meet-content">
+            <div class="meet-text">
+                <p>Somos apaixonados por conectar pessoas a lugares autênticos. A Viajaki nasceu do desejo de fugir dos pontos turísticos óbvios e mostrar o coração de cada país.</p>
+                <p>Localizados no coração do mundo, nossa equipe de especialistas está pronta para desenhar o roteiro dos seus sonhos.</p>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop"
+                 alt="[Imagem da equipe]" class="meet-image">
+        </div>
+
+        <a href="#home" class="back-to-top">↑ Voltar ao Topo</a>
+    </section>
+
+    <section id="advice">
+        <h2>Dicas de Viagem</h2>
+
+        <div class="advice-list">
+            <article>
+                <h3>1. Viaje Leve</h3>
+                <p>Opte por mochilas ou malas de mão para facilitar a locomoção em ruas de pedra.</p>
+            </article>
+
+            <article>
+                <h3>2. Aprenda o Básico</h3>
+                <p>Saber dizer "Obrigado" e "Por Favor" no idioma local abre portas e sorrisos em qualquer lugar.</p>
+            </article>
+
+            <article>
+                <h3>3. Seguro Viagem</h3>
+                <p>Nunca saia de casa sem cobertura. Imprevistos acontecem, e estar protegido garante sua paz de espírito.</p>
+            </article>
+        </div>
+
+        <a href="#home" class="back-to-top">↑ Voltar ao Topo</a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Viajaki - Todos os direitos reservados.</p>
+</footer>
+
+<script>
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.style.backgroundColor = 'rgba(44, 62, 80, 1)';
+        } else {
+            header.style.backgroundColor = 'rgba(44, 62, 80, 0.95)';
+        }
+    });
+</script>
+
+</body>
+</html>
